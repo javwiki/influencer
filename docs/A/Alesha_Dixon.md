@@ -5,6 +5,10 @@ verification: verified
 
 # Alesha Dixon
 
+![Alesha Dixon的照片](../assets/portraits/A/Alesha_Dixon.webp){ width="293" loading="lazy" }
+
+*照片由 Johnvedwards 提供，来自 [维基共享资源](https://commons.wikimedia.org/wiki/File:Alesha_Dixon_at_Tup_Tup_Palace_%28cropped%29.jpg)，依据 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) 使用。图片已缩放并转换为 WebP。*
+
 ## 简介
 
 英国歌手、说唱歌手、舞者及电视节目主持人，1978年10月7日出生。她以女子组合 Mis-Teeq 成员身份进入大众视野，组合解散后转向个人音乐与电视事业。

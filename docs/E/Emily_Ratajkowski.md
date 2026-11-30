@@ -5,6 +5,10 @@ verification: verified
 
 # Emily Ratajkowski
 
+![Emily Ratajkowski的照片](../assets/portraits/E/Emily_Ratajkowski.webp){ width="220" loading="lazy" }
+
+*照片由 Rogue Artists 提供，来自 [维基共享资源](https://commons.wikimedia.org/wiki/File:Emily_Ratajkowski_at_Emmy_Awards_2016_%28cropped%29.jpg)，依据 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) 使用。图片已缩放并转换为 WebP。*
+
 ## 简介
 
 美国模特、演员及作家，1991年出生于英国伦敦，在美国加利福尼亚州成长。她早年参与表演与模特工作，因出演音乐录影带《Blurred Lines》受到广泛关注，之后拓展至电影、时尚与写作领域。

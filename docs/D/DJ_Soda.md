@@ -5,6 +5,10 @@ verification: verified
 
 # DJ Soda
 
+![DJ Soda的照片](../assets/portraits/D/DJ_Soda.webp){ width="250" loading="lazy" }
+
+*照片由 K-POPIT 케이팝잇 提供，来自 [维基共享资源](https://commons.wikimedia.org/wiki/File:DJ_Soda_03.jpg)，依据 [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) 使用。图片已缩放并转换为 WebP。*
+
 ## 简介
 
 DJ Soda（本名 Hwang So-hee，韩文：황소희，1988年4月7日—），韩国 DJ 与模特，出生于首尔。自 2013 年 6 月开始 DJ 生涯，长期活跃于亚洲各大音乐节，包括泰国 S2O 泼水音乐节、新加坡 Typhoon 8 等；2016 年经华纳音乐发行首张 EP《Closer》，2018 年签约 Starship Entertainment 旗下厂牌 Highline Entertainment，与 Walshy Fire 合作的单曲《Never Let You In》曾在新加坡、马来西亚、香港、印尼等地区音乐榜单登顶。

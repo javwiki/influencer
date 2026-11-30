@@ -5,6 +5,10 @@ verification: verified
 
 # Kate Upton
 
+![Kate Upton的照片](../assets/portraits/K/Kate_Upton.webp){ width="320" loading="lazy" }
+
+*照片由 Agape Lataillade 提供，来自 [维基共享资源](https://commons.wikimedia.org/wiki/File:Kate_Upton_in_2021.jpg)，依据 [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) 使用。图片已缩放并转换为 WebP。*
+
 ## 简介
 
 美国模特、演员，1992年出生于密歇根州，在佛罗里达州成长。她因参与《体育画报》泳装特刊而获得广泛关注，并在商业广告、杂志封面和电影领域开展工作。

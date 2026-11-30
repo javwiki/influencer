@@ -5,6 +5,10 @@ verification: verified
 
 # Ariana Grande
 
+![Ariana Grande的照片](../assets/portraits/A/Ariana_Grande.webp){ width="267" loading="lazy" }
+
+*照片由 PhilipRomano 提供，来自 [维基共享资源](https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg)，依据 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) 使用。图片已缩放并转换为 WebP。*
+
 ## 简介
 
 美国歌手、词曲作者及演员，1993年出生于佛罗里达州博卡拉顿。她早年参与百老汇音乐剧，随后凭借电视剧《胜利之歌》及其衍生剧积累知名度，并在进入流行音乐领域后成为具有广泛影响力的歌手。

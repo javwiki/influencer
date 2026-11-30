@@ -5,6 +5,10 @@ verification: verified
 
 # Dita Von Teese
 
+![Dita Von Teese的照片](../assets/portraits/D/Dita_Von_Teese.webp){ width="250" loading="lazy" }
+
+*照片由 Austrian Airlines / Michèle Pauty 提供，来自 [维基共享资源](https://commons.wikimedia.org/wiki/File:Dita_von_Teese_-_Life_Ball_2015_%2817675076901%29_%28cropped%29.jpg)，依据 [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) 使用。图片已缩放并转换为 WebP。*
+
 ## 简介
 
 美国滑稽歌舞表演者、模特、服装设计师及作家，1972年出生于密歇根州。她以复兴经典滑稽歌舞表演美学而知名，舞台造型常借鉴20世纪中叶好莱坞与复古时尚。
